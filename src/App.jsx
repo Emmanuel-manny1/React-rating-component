@@ -1,25 +1,26 @@
 import "./index.css";
 import { Card } from "./Components/Card";
 import { ThankYou } from "./Components/ThankYou";
-import { useContext } from "react";
-import { RatingContext, RatingProvider } from "./Components/RatingContext";
+// import { useContext } from "react";
+// import { RatingContext, RatingProvider } from "./Components/RatingContext";
 
 function App() {
   return (
-    <RatingProvider>
+    // <RatingProvider>
       <Main />
-    </RatingProvider>
+    // </RatingProvider>
   );
 }
 
 function Main() {
-  const {submitted} = useContext(RatingContext);
+  // const {submitted} = useContext(RatingContext);
   return (
     <>
-     {submitted ? 
+     {/* {submitted ?  */}
       <ThankYou />
-       : 
-      <Card />}
+       {/* :  */}
+      <Card />
+      {/* } */}
     </>
   );
 }
