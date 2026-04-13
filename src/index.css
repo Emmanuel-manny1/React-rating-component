@@ -1,0 +1,111 @@
+:root {
+  --clr-darkgrey: hsl(216, 12%, 8%);
+  --clr-white: hsl(0, 100%, 100%);
+  --clr-grey: hsl(213, 19%, 18%);
+  --clr-lightgrey: hsl(217, 12%, 63%);
+  --clr-orange: hsl(25, 97%, 53%);
+}
+
+body {
+  background-color: var(--clr-darkgrey);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background: var(--clr-grey);
+  color: var(--clr-white);
+  width: 320px;
+  border-radius: 20px;
+  padding: 2rem;
+}
+
+.icon {
+  background-color: hsl(212, 31%, 54%);
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+}
+
+.icon img {
+  width: 15px;
+  height: 15px;
+}
+
+.card h2 {
+  /* margin-bottom: 2rem; */
+  font-family: "Overpass", sans-serif;
+}
+
+.card p {
+  color: var(--clr-lightgrey);
+  font-size: 15px;
+  font-weight: 400;
+  font-family: "Overpass", sans-serif;
+}
+
+.rating-container {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.rating-container button {
+  background: hsl(213, 19%, 24%);
+  color: var(--clr-lightgrey);
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+}
+
+.rating-container button:hover {
+  background: var(--clr-orange);
+  color: var(--clr-white);
+}
+
+.rating-container button.active {
+  background: hsl(217, 12%, 63%);
+  color: var(--clr-white);
+}
+
+.submit-btn {
+  width: 300px;
+  border-radius: 25px;
+  background: var(--clr-orange);
+  padding: 12px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: var(--clr-white);
+  color: var(--clr-orange);
+}
+
+.thank-you {
+  text-align: center;
+}
+
+.selected {
+  background: rgba(30, 30, 40, 0.3);
+  border-radius: 20px;
+  padding: 5px 15px;
+  width: 150px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 15px;
+}
+
+.selected-txt {
+  color: hsl(25, 56%, 48%);
+}
+
