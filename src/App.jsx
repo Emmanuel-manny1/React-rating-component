@@ -1,28 +1,17 @@
 import "./index.css";
 import { Card } from "./Components/Card";
 import { ThankYou } from "./Components/ThankYou";
-// import { useContext } from "react";
-// import { RatingContext, RatingProvider } from "./Components/RatingContext";
+import { RatingContext, RatingProvider } from "./Components/RatingContext";
+import { useContext } from "react";
 
 function App() {
-  return (
-    // <RatingProvider>
-      <Main />
-    // </RatingProvider>
-  );
-}
+  // use the Provider in the main.js to wrap the App
+  // useContext should not be used with the context provider in the same page
+  const { submitted } = useContext(RatingContext); // useContext
 
-function Main() {
-  // const {submitted} = useContext(RatingContext);
-  return (
-    <>
-     {/* {submitted ?  */}
-      <ThankYou />
-       {/* :  */}
-      <Card />
-      {/* } */}
-    </>
-  );
+  console.log(submitted);
+
+  return <>{submitted ? <ThankYou /> : <Card />}</>;
 }
 
 export default App;

@@ -1,10 +1,10 @@
-// import { useContext } from "react";
-// import { RatingContext } from "./RatingContext";
+import { useContext } from "react";
+import { RatingContext } from "./RatingContext";
 
 export const SubmitButton = () => {
-  // const { setSubmitted } = useContext(RatingContext);
+  const { setSubmitted } = useContext(RatingContext);
   const handleSubmit = () => {
-    // setSubmitted(true);
+    setSubmitted(true);
   };
 
   return (
